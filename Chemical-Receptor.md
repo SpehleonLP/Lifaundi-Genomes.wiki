@@ -34,7 +34,7 @@ The chemical associated with the receptor is constantly monitored to see if it s
 | | `Mutation Degree` | Increase severity of mutations during mating |
 | `Drive` | 0-24 | Sets a particular drive level in the organism |
 | `Pheremone` | 0-7 <img width=200/> | How much of a given pheremone to output into the world.<br>Organisms sum the pheremones of nearby organisms, less their own, and this value can be read via the corresponding pheremone emitter locus.  For a plant "nearby" is in the same room, for a creature "nearby" is something they can see.|
-| `Involuntary` | 0-19  | Where 'n' is a number from 0 through to 7. Sends a script message with the message number 80+N, this can be silenced by setting the latency of the involuntary action via script.|
+| `Involuntary` | 0-19  | Sends a script message with the message number 80+N, this can be silenced by setting the latency of the involuntary action via script.|
 
 # Chemical Information
 
@@ -61,7 +61,7 @@ The formula for calculating the value that the locus will be set to for Analogue
 
     R = Nominal + (((ChemicalAmount - Threshold) * Gain) * R)
 
-Where R is 1 if 'Output Reduces with increased stimulation' is not checked and -1 if it is checked. So the nominal will be reduced or increased based upon this flag.
+Where R is 1 if 'Invert' is `true` and -1 if it is `false`. So the nominal will be reduced or increased based upon this flag.
 
 The formula for calculating the value that the locus will be set to for Digital receptors is:
 
