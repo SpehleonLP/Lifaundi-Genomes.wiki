@@ -4,7 +4,7 @@ Defines the breakdown rate of a chemical
 
 # Example
 
-gene halflife = { "Cyanide"                  = 1.9 min };
+     gene halflife = { "Cyanide"                  = 1.9 min };
 
 # Chemical Information
 
