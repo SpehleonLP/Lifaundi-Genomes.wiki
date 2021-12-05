@@ -77,7 +77,7 @@ Chemical Information
 ### Chemical
 Defines the particular chemical that will be injected into the creature.
 ### SampleRate
-Sample Rate indicates how often the emitter is processed and therefore how often the chemical will be injected into the creature. The higher the value the slower the rate. A rate of zero is instantaneous and a rate of 255 appears to be almost never.
+Sample Rate indicates how often the emitter is processed and therefore how often the chemical will be injected into the creature. The higher the value the slower the rate. The emitter's timer is incremented by the clockrate of it's organ every tick; and when this timer value exceeds the value of SampleRate*255 the emitter executes and the timer is reset.
 ### Gain
 Defines how much chemical will be injected into the creature. Note that this will increase the amount of chemical in the creature by the given amount, not replace it entirely. See the description of 'Emitter Type' above for the calculation used to work out the amount.
 ### Threshold
