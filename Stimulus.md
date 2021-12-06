@@ -24,8 +24,8 @@ Stimulus genes control how the organism responds to things that effect it.
 | `Feedback` <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> | `Reward` <br> `Punish` <br> `Yes` <br> `No` <br> `Speech` <br> `NewWord`  <br> <br> <br> <br> <br> <br> <br> <br>  | `Something` <br> `Player` <br> `Creature` <br> `Sibling` <br> `Parent` <br> `MyChild` <br> `MyGenus` <br> `MyGenusAndSex` <br> `MyGenusOppSex` <br> `Stopped` <br> `Moving` <br> `CarriedByMe` <br> `CarriedBySomeone` |
 | `Somatic` | 0-19  | (Involuntary Action) |
 | `Navigation` <br><br><br><br><br><br><br><br><br><br><br><br><br> | `Bonk` <br> `Approach Edge` <br> `Retreat Edge` <br> `Fall` <br> `Impact` <br> `Teleport` <br> `Go Nowhere` <br> `Go In` <br> `Go Out` <br> `Go Up` <br> `Go Down` <br> `Go Left` <br> `Go Right`  | |
-| `SmellPeak` | 0-20  | |
-| `SmellTrough` | 0-20  |  |
+| `SmellPeak` | 0-19  | |
+| `SmellTrough` | 0-19  |  |
 | `Miscellaneous`  <br><br><br><br><br><br>  | `Failed` <br> `Patience` <br> `Sleeping` <br> `Dreaming` <br> `Found Company`  <br> `Mated` | |
 | `Script` | 0-32  | |
 
