@@ -1,0 +1,1 @@
+Lifaundi wouldn't be possible without the [research done by chris double](http://double.nz/creatures/)
