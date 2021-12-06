@@ -12,7 +12,7 @@
 # Biochemistry
 ### [Half Lives](https://github.com/SpehleonLP/Lifaundi-Genomes/wiki/Initial-Concentration)
 ### [Initial Concentration](https://github.com/SpehleonLP/Lifaundi-Genomes/wiki/Half-Lives)
-### [Promoter](https://github.com/SpehleonLP/Lifaundi-Genomes/wiki/Chemical-Receptor)
+### [Promoter](https://github.com/SpehleonLP/Lifaundi-Genomes/wiki/Promoter)
 
 ***
 
