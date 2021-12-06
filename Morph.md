@@ -1,6 +1,6 @@
 # Overview
 
-Controls weights of shapekeys used when generating [Creature Mesh](https://github.com/SpehleonLP/Lifaundi-Genomes/wiki/Mesh) from mesh file.
+Controls weights of shapekeys used when generating [Creature Mesh](Mesh) from mesh file.
 
 # Example
 
