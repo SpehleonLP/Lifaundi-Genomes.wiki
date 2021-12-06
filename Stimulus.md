@@ -17,6 +17,8 @@ Stimulus genes control how the organism responds to things that effect it.
 
 # Stimuli
 
+| Category | Event  | Detail |
+| --- | --- | --- |
 | `Action` | Second  | Description |
 | `DoneToMe` | Second  | Description |
 | `Feedback` | Second  | Description |
