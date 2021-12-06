@@ -43,6 +43,6 @@ How strongly should the neuron, if any, corresponding to this stimulus be activa
 
 Should the chemical adjustment be modulated by the strength of the stimulus?
 
-## detectIfAsleep
+### detectIfAsleep
 
 If set to false the stimulus will not process if the creature is asleep.
